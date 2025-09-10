@@ -1,0 +1,151 @@
+/* Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: 'Segoe UI', sans-serif;
+
+  line-height: 1.6;
+
+  background-color: #f0f4f8;
+
+  color: #333;
+
+}
+
+header {
+
+  background-color: #0077cc;
+
+  color: #fff;
+
+  text-align: center;
+
+  padding: 2rem 1rem;
+
+}
+
+nav {
+
+  background: #005fa3;
+
+  padding: 1rem;
+
+  text-align: center;
+
+}
+
+nav ul {
+
+  list-style: none;
+
+}
+
+nav ul li {
+
+  display: inline;
+
+  margin: 0 1rem;
+
+}
+
+nav ul li a {
+
+  color: #fff;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+}
+
+section {
+
+  padding: 2rem;
+
+  max-width: 800px;
+
+  margin: auto;
+
+}
+
+h2 {
+
+  color: #0077cc;
+
+  margin-bottom: 1rem;
+
+}
+
+ul {
+
+  list-style-type: disc;
+
+  margin-left: 1.5rem;
+
+}
+
+form {
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+form input, form textarea {
+
+  padding: 0.75rem;
+
+  margin-bottom: 1rem;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+}
+
+form button {
+
+  padding: 0.75rem;
+
+  background-color: #0077cc;
+
+  color: #fff;
+
+  border: none;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+form button:hover {
+
+  background-color: #005fa3;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 1rem;
+
+  background-color: #0077cc;
+
+  color: white;
+
+  margin-top: 2rem;
+
+}
